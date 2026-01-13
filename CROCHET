@@ -1,0 +1,382 @@
+crochet-by-indra/
+│
+├── index.html          ← Homepage
+├── shop.html           ← Shop page with product listings
+├── about.html          ← About page
+├── contact.html        ← Contact page with WhatsApp link
+├── product.html        ← Example product detail page
+├── style.css           ← All styling
+├── script.js           ← WhatsApp + currency switch JS
+└── images/             ← Folder for product images
+    ├── product1.jpg
+    ├── product2.jpg
+    └── (add more later)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crochet By Indra</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>Crochet By Indra</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Handmade Crochet Creations</h2>
+  <p>Warm • Cozy • Made with Love</p>
+  <a href="shop.html" class="btn">Shop Now</a>
+</section>
+
+<section class="features">
+  <div>🧶 100% Handmade</div>
+  <div>💳 Secure Payments (Canada + India)</div>
+  <div>📱 WhatsApp Ordering</div>
+</section>
+
+<section class="instagram">
+  <h2>Follow Us on Instagram</h2>
+  <p>See our latest crochet creations & updates</p>
+  <a href="#" class="btn-outline">Instagram Shop (Coming Soon)</a>
+</section>
+
+<section class="reviews">
+  <h2>What Our Customers Say</h2>
+
+  <div class="review">
+    ⭐⭐⭐⭐⭐  
+    <p>Beautiful quality and fast delivery. Loved my bag!</p>
+    <strong>— Ayesha</strong>
+  </div>
+
+  <div class="review">
+    ⭐⭐⭐⭐⭐  
+    <p>Very neat crochet work. Highly recommended.</p>
+    <strong>— Neha</strong>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Crochet By Indra | Handmade in Canada</p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop | Crochet By Indra</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>Crochet By Indra</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="currency-switch">
+  <button onclick="setCurrency('CAD')">Canada (CAD)</button>
+  <button onclick="setCurrency('INR')">India (INR)</button>
+</div>
+
+<section class="products">
+
+  <!-- Product 1 -->
+  <div class="product">
+    <a href="product.html">
+      <img src="images/product1.jpg" alt="Crochet Hand Bag">
+    </a>
+    <h3>Crochet Hand Bag</h3>
+    <p class="price" data-cad="45" data-inr="2800">$45 CAD</p>
+    <div class="payment-icons">
+      💳 Card | 🅿️ PayPal | 🇮🇳 GPay | 📱 PhonePe | 💼 Paytm
+    </div>
+    <p class="pay-title">Pay from Canada / International</p>
+    <a href="#" class="btn">Pay with Card / PayPal</a>
+    <p class="pay-title">Pay from India (UPI)</p>
+    <a href="#" class="btn upi">Pay via GPay / Paytm</a>
+    <button class="whatsapp" onclick="whatsappOrder('Crochet Hand Bag')">Order on WhatsApp</button>
+  </div>
+
+  <!-- Product 2 -->
+  <div class="product">
+    <a href="product.html">
+      <img src="images/product2.jpg" alt="Crochet Wallet">
+    </a>
+    <h3>Crochet Wallet</h3>
+    <p class="price" data-cad="25" data-inr="1500">$25 CAD</p>
+    <div class="payment-icons">
+      💳 Card | 🅿️ PayPal | 🇮🇳 GPay | 📱 PhonePe | 💼 Paytm
+    </div>
+    <p class="pay-title">Pay from Canada / International</p>
+    <a href="#" class="btn">Pay with Card / PayPal</a>
+    <p class="pay-title">Pay from India (UPI)</p>
+    <a href="#" class="btn upi">Pay via GPay / Paytm</a>
+    <button class="whatsapp" onclick="whatsappOrder('Crochet Wallet')">Order on WhatsApp</button>
+  </div>
+
+</section>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | Crochet By Indra</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>About Crochet By Indra</h1>
+</header>
+
+<section class="content">
+  <p>Crochet By Indra is a handmade crochet brand based in Canada. Each piece is thoughtfully crafted with love, care, and attention to detail.</p>
+  <p>Our mission is to create cozy, elegant, and timeless crochet creations that add warmth and beauty to your everyday life.</p>
+</section>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Crochet By Indra</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Contact Us</h1>
+</header>
+
+<section class="content">
+  <p>Have questions or custom orders?</p>
+  <a class="btn" href="https://wa.me/19056090247" target="_blank">Message Us on WhatsApp</a>
+  <p>Email: coming soon</p>
+</section>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crochet Hand Bag | Crochet By Indra</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>Crochet By Indra</h1>
+</header>
+
+<section class="product-detail">
+  <img src="images/product1.jpg" alt="Crochet Hand Bag">
+
+  <div>
+    <h2>Crochet Hand Bag</h2>
+    <p class="price" data-cad="45" data-inr="2800">$45 CAD</p>
+    <p>Handcrafted crochet handbag made with premium yarn. Perfect for daily use and special occasions.</p>
+    <p class="pay-title">Pay from Canada / International</p>
+    <a href="#" class="btn">Pay with Card / PayPal</a>
+    <p class="pay-title">Pay from India (UPI)</p>
+    <a href="#" class="btn upi">Pay via GPay / Paytm</a>
+    <button class="whatsapp" onclick="whatsappOrder('Crochet Hand Bag')">Order on WhatsApp</button>
+  </div>
+</section>
+
+</body>
+</html>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f6f2eb;
+  color: #4b4035;
+}
+
+header {
+  background: #e7dcc8;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #4b4035;
+  font-weight: 600;
+}
+
+.hero {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.btn {
+  background: #b89b72;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.btn-outline {
+  border: 2px solid #b89b72;
+  color: #b89b72;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.product {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.product-detail {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.product-detail img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+@media (min-width: 768px) {
+  .product-detail {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.whatsapp {
+  background: #25D366;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+.instagram {
+  background: #efe6d8;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #e7dcc8;
+}
+
+.reviews {
+  background: #f0e7d8;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.review {
+  max-width: 400px;
+  margin: 15px auto;
+  font-style: italic;
+}
+
+.currency-switch {
+  text-align: center;
+  margin: 20px;
+}
+
+.currency-switch button {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  background: #d8c7a8;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.pay-title {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.upi {
+  background: #5f259f;
+  color: white;
+}
+
+.payment-icons {
+  font-size: 13px;
+  margin: 8px 0;
+  color: #6b5c4b;
+}
+function whatsappOrder(product) {
+  let phone = "19056090247";
+  let message = `Hello! I would like to order: ${product}`;
+  let url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+  window.open(url, "_blank");
+}
+
+function setCurrency(currency) {
+  document.querySelectorAll('.price').forEach(price => {
+    if (currency === 'CAD') {
+      price.innerText = `$${price.dataset.cad} CAD`;
+    } else {
+      price.innerText = `₹${price.dataset.inr} INR`;
+    }
+  });
+}
